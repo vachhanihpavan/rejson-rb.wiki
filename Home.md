@@ -2,7 +2,7 @@ Welcome to the rejson-rb wiki!
 
 Please check following pages for detailed commands documentation.
 
-* GET/SET
+* [GET/SET](https://github.com/vachhanihpavan/rejson-rb/wiki/GET-SET)
 * DEL
 * MGET
 * TYPE
